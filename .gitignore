@@ -1,0 +1,8 @@
+# downloaded tables, per-band files and render results
+data/
+renders/
+*_bands/
+*.hpbrdf
+*.pbrdf
+*_explore.png
+__pycache__/
